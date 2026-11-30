@@ -22,10 +22,10 @@
 
 | Project | Last Commit | Description | 
 |---|:-:|---| 
-| [glass-ships/homepage](https://github.com/glass-ships/homepage) | 3 days ago |  | 
-| [glass-ships/project-templates](https://github.com/glass-ships/project-templates) | 3 days ago |  | 
-| [reflectometry/refl1d](https://github.com/reflectometry/refl1d) | 5 days ago | 1-D reflectometry fitting | 
-| [neutrons/MagnetismReflectometer](https://github.com/neutrons/MagnetismReflectometer) | 1 week ago | Reduction code for the SNS Magnetism Reflectometer | 
+| [glass-ships/homepage](https://github.com/glass-ships/homepage) | 4 days ago |  | 
+| [glass-ships/project-templates](https://github.com/glass-ships/project-templates) | 4 days ago |  | 
+| [reflectometry/refl1d](https://github.com/reflectometry/refl1d) | 6 days ago | 1-D reflectometry fitting | 
+| [neutrons/MagnetismReflectometer](https://github.com/neutrons/MagnetismReflectometer) | 2 weeks ago | Reduction code for the SNS Magnetism Reflectometer | 
 | [mantidproject/mantid](https://github.com/mantidproject/mantid) | 2 weeks ago | Main repository for Mantid code | 
 
 
