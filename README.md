@@ -22,8 +22,8 @@
 
 | Project | Last Commit | Description | 
 |---|:-:|---| 
-| [glass-ships/homepage](https://github.com/glass-ships/homepage) | 5 days ago |  | 
-| [glass-ships/project-templates](https://github.com/glass-ships/project-templates) | 5 days ago |  | 
+| [glass-ships/homepage](https://github.com/glass-ships/homepage) | 6 days ago |  | 
+| [glass-ships/project-templates](https://github.com/glass-ships/project-templates) | 6 days ago |  | 
 | [reflectometry/refl1d](https://github.com/reflectometry/refl1d) | 1 week ago | 1-D reflectometry fitting | 
 | [neutrons/MagnetismReflectometer](https://github.com/neutrons/MagnetismReflectometer) | 2 weeks ago | Reduction code for the SNS Magnetism Reflectometer | 
 | [mantidproject/mantid](https://github.com/mantidproject/mantid) | 2 weeks ago | Main repository for Mantid code | 
@@ -33,8 +33,8 @@
 
 | Project | Latest Release| Description |
 |---|:-:|---| 
+| [neutrons/LiquidsReflectometer](https://github.com/neutrons/LiquidsReflectometer) | [exp3.1.1rc1](https://github.com/neutrons/LiquidsReflectometer/releases/tag/exp3.1.1rc1) | Reduction scripts for the Liquids Reflectometer | 
 | [neutrons/drtsans](https://github.com/neutrons/drtsans) | [v1.38.0](https://github.com/neutrons/drtsans/releases/tag/v1.38.0) | The ORNL SANS instruments reduction package  | 
-| [neutrons/LiquidsReflectometer](https://github.com/neutrons/LiquidsReflectometer) | [exp3.1.0](https://github.com/neutrons/LiquidsReflectometer/releases/tag/exp3.1.0) | Reduction scripts for the Liquids Reflectometer | 
 | [neutrons/usansred](https://github.com/neutrons/usansred) | [v1.10.0](https://github.com/neutrons/usansred/releases/tag/v1.10.0) | USANS Data Reduction and Data Analysis | 
 | [neutrons/MagnetismReflectometer](https://github.com/neutrons/MagnetismReflectometer) | [v2.21.0rc4](https://github.com/neutrons/MagnetismReflectometer/releases/tag/v2.21.0rc4) | Reduction code for the SNS Magnetism Reflectometer | 
 | [mantidproject/mantid](https://github.com/mantidproject/mantid) | [v7.0.20261109.1636](https://github.com/mantidproject/mantid/releases/tag/v7.0.20261109.1636) | Main repository for Mantid code | 
