@@ -22,19 +22,19 @@
 
 | Project | Last Commit | Description | 
 |---|:-:|---| 
-| [bumps/bumps](https://github.com/bumps/bumps) | 3 days ago | Data fitting with uncertainty analysis | 
-| [neutrons/quicknxs](https://github.com/neutrons/quicknxs) | 3 days ago | Magnetism reflectometry reduction application. | 
-| [glass-ships/project-templates](https://github.com/glass-ships/project-templates) | 3 days ago |  | 
+| [bumps/bumps](https://github.com/bumps/bumps) | 4 days ago | Data fitting with uncertainty analysis | 
+| [neutrons/quicknxs](https://github.com/neutrons/quicknxs) | 4 days ago | Magnetism reflectometry reduction application. | 
+| [glass-ships/project-templates](https://github.com/glass-ships/project-templates) | 4 days ago |  | 
 | [glass-ships/homepage](https://github.com/glass-ships/homepage) | 1 week ago |  | 
-| [reflectometry/refl1d](https://github.com/reflectometry/refl1d) | 1 week ago | 1-D reflectometry fitting | 
+| [reflectometry/refl1d](https://github.com/reflectometry/refl1d) | 2 weeks ago | 1-D reflectometry fitting | 
 
 
 ### 🚀 Recent releases I contributed to
 
 | Project | Latest Release| Description |
 |---|:-:|---| 
-| [mantidproject/mantid](https://github.com/mantidproject/mantid) | [v7.0.20261204.2006](https://github.com/mantidproject/mantid/releases/tag/v7.0.20261204.2006) | Main repository for Mantid code | 
-| [neutrons/LiquidsReflectometer](https://github.com/neutrons/LiquidsReflectometer) | [exp3.1.2](https://github.com/neutrons/LiquidsReflectometer/releases/tag/exp3.1.2) | Reduction scripts for the Liquids Reflectometer | 
+| [neutrons/LiquidsReflectometer](https://github.com/neutrons/LiquidsReflectometer) | [exp3.1.3](https://github.com/neutrons/LiquidsReflectometer/releases/tag/exp3.1.3) | Reduction scripts for the Liquids Reflectometer | 
+| [mantidproject/mantid](https://github.com/mantidproject/mantid) | [v7.0.20261206.1436](https://github.com/mantidproject/mantid/releases/tag/v7.0.20261206.1436) | Main repository for Mantid code | 
 | [neutrons/drtsans](https://github.com/neutrons/drtsans) | [v1.38.0](https://github.com/neutrons/drtsans/releases/tag/v1.38.0) | The ORNL SANS instruments reduction package  | 
 | [neutrons/usansred](https://github.com/neutrons/usansred) | [v1.10.0](https://github.com/neutrons/usansred/releases/tag/v1.10.0) | USANS Data Reduction and Data Analysis | 
 | [neutrons/MagnetismReflectometer](https://github.com/neutrons/MagnetismReflectometer) | [v2.21.0rc4](https://github.com/neutrons/MagnetismReflectometer/releases/tag/v2.21.0rc4) | Reduction code for the SNS Magnetism Reflectometer | 
