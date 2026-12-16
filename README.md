@@ -22,7 +22,7 @@
 
 | Project | Last Commit | Description | 
 |---|:-:|---| 
-| [mantidproject/mantid](https://github.com/mantidproject/mantid) | 1 day ago | Main repository for Mantid code | 
+| [mantidproject/mantid](https://github.com/mantidproject/mantid) | 2 days ago | Main repository for Mantid code | 
 | [neutrons/LiquidsReflectometer](https://github.com/neutrons/LiquidsReflectometer) | 1 week ago | Reduction scripts for the Liquids Reflectometer | 
 | [neutrons/quicknxs](https://github.com/neutrons/quicknxs) | 1 week ago | Magnetism reflectometry reduction application. | 
 | [glass-ships/project-templates](https://github.com/glass-ships/project-templates) | 1 week ago |  | 
@@ -33,11 +33,11 @@
 
 | Project | Latest Release| Description |
 |---|:-:|---| 
-| [mantidproject/mantid](https://github.com/mantidproject/mantid) | [v7.0.20261211.1151](https://github.com/mantidproject/mantid/releases/tag/v7.0.20261211.1151) | Main repository for Mantid code | 
+| [ornlneutronimaging/iBeatles](https://github.com/ornlneutronimaging/iBeatles) | [v1.3.1](https://github.com/ornlneutronimaging/iBeatles/releases/tag/v1.3.1) | Deprecated: Python GUI to fit Bragg edges and display strain. Replaced by iBEAMS at VENUS and the upcoming iBeatles 2.0. | 
+| [bumps/bumps](https://github.com/bumps/bumps) | [v1.1.0rc1](https://github.com/bumps/bumps/releases/tag/v1.1.0rc1) | Data fitting with uncertainty analysis | 
+| [mantidproject/mantid](https://github.com/mantidproject/mantid) | [v7.0.20261214.2145](https://github.com/mantidproject/mantid/releases/tag/v7.0.20261214.2145) | Main repository for Mantid code | 
 | [neutrons/Shiver](https://github.com/neutrons/Shiver) | [v1.11.0rc1](https://github.com/neutrons/Shiver/releases/tag/v1.11.0rc1) | Spectroscopy Histogram Visualizer for Event Reduction | 
 | [neutrons/LiquidsReflectometer](https://github.com/neutrons/LiquidsReflectometer) | [v2.12.0rc2](https://github.com/neutrons/LiquidsReflectometer/releases/tag/v2.12.0rc2) | Reduction scripts for the Liquids Reflectometer | 
-| [neutrons/drtsans](https://github.com/neutrons/drtsans) | [v1.38.0](https://github.com/neutrons/drtsans/releases/tag/v1.38.0) | The ORNL SANS instruments reduction package  | 
-| [neutrons/usansred](https://github.com/neutrons/usansred) | [v1.10.0](https://github.com/neutrons/usansred/releases/tag/v1.10.0) | USANS Data Reduction and Data Analysis | 
 
 ### 🌱 I’m currently learning
 - Front End development w/ TypeScript and Vue/React
