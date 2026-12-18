@@ -22,21 +22,21 @@
 
 | Project | Last Commit | Description | 
 |---|:-:|---| 
-| [mantidproject/mantid](https://github.com/mantidproject/mantid) | 3 days ago | Main repository for Mantid code | 
-| [neutrons/LiquidsReflectometer](https://github.com/neutrons/LiquidsReflectometer) | 1 week ago | Reduction scripts for the Liquids Reflectometer | 
-| [neutrons/quicknxs](https://github.com/neutrons/quicknxs) | 1 week ago | Magnetism reflectometry reduction application. | 
-| [glass-ships/project-templates](https://github.com/glass-ships/project-templates) | 1 week ago |  | 
-| [bumps/bumps](https://github.com/bumps/bumps) | 1 week ago | Data fitting with uncertainty analysis | 
+| [glass-ships/glass-fish](https://github.com/glass-ships/glass-fish) | 1 day ago | Custom fish fish environment with a (kinda) pretty prompt, and some convenience aliases and functions. | 
+| [glass-ships/glass-config](https://github.com/glass-ships/glass-config) | 1 day ago | General shell-agnostic configuration for personalized terminal environments | 
+| [glass-ships/project-templates](https://github.com/glass-ships/project-templates) | 1 day ago |  | 
+| [neutrons/NeutronsStandard](https://github.com/neutrons/NeutronsStandard) | 1 day ago | Python library repo for atomic software components generally applicable across neutrons repositories. | 
+| [mantidproject/mantid](https://github.com/mantidproject/mantid) | 4 days ago | Main repository for Mantid code | 
 
 
 ### 🚀 Recent releases I contributed to
 
 | Project | Latest Release| Description |
 |---|:-:|---| 
-| [reflectometry/refl1d](https://github.com/reflectometry/refl1d) | [v1.0.2rc0](https://github.com/reflectometry/refl1d/releases/tag/v1.0.2rc0) | 1-D reflectometry fitting | 
-| [mantidproject/mantid](https://github.com/mantidproject/mantid) | [v7.0.20261215.1338](https://github.com/mantidproject/mantid/releases/tag/v7.0.20261215.1338) | Main repository for Mantid code | 
+| [reflectometry/refl1d](https://github.com/reflectometry/refl1d) | [v1.0.2](https://github.com/reflectometry/refl1d/releases/tag/v1.0.2) | 1-D reflectometry fitting | 
+| [bumps/bumps](https://github.com/bumps/bumps) | [v1.1.0](https://github.com/bumps/bumps/releases/tag/v1.1.0) | Data fitting with uncertainty analysis | 
+| [mantidproject/mantid](https://github.com/mantidproject/mantid) | [v7.0.20261216.1805](https://github.com/mantidproject/mantid/releases/tag/v7.0.20261216.1805) | Main repository for Mantid code | 
 | [ornlneutronimaging/iBeatles](https://github.com/ornlneutronimaging/iBeatles) | [v1.3.1](https://github.com/ornlneutronimaging/iBeatles/releases/tag/v1.3.1) | Deprecated: Python GUI to fit Bragg edges and display strain. Replaced by iBEAMS at VENUS and the upcoming iBeatles 2.0. | 
-| [bumps/bumps](https://github.com/bumps/bumps) | [v1.1.0rc1](https://github.com/bumps/bumps/releases/tag/v1.1.0rc1) | Data fitting with uncertainty analysis | 
 | [neutrons/Shiver](https://github.com/neutrons/Shiver) | [v1.11.0rc1](https://github.com/neutrons/Shiver/releases/tag/v1.11.0rc1) | Spectroscopy Histogram Visualizer for Event Reduction | 
 
 ### 🌱 I’m currently learning
