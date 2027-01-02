@@ -33,7 +33,7 @@
 
 | Project | Latest Release| Description |
 |---|:-:|---| 
-| [mantidproject/mantid](https://github.com/mantidproject/mantid) | [v7.0.20261230.2135](https://github.com/mantidproject/mantid/releases/tag/v7.0.20261230.2135) | Main repository for Mantid code | 
+| [mantidproject/mantid](https://github.com/mantidproject/mantid) | [v7.0.20261231.2320](https://github.com/mantidproject/mantid/releases/tag/v7.0.20261231.2320) | Main repository for Mantid code | 
 | [reflectometry/refl1d](https://github.com/reflectometry/refl1d) | [v1.0.2](https://github.com/reflectometry/refl1d/releases/tag/v1.0.2) | 1-D reflectometry fitting | 
 | [bumps/bumps](https://github.com/bumps/bumps) | [v1.1.0](https://github.com/bumps/bumps/releases/tag/v1.1.0) | Data fitting with uncertainty analysis | 
 | [ornlneutronimaging/iBeatles](https://github.com/ornlneutronimaging/iBeatles) | [v1.3.1](https://github.com/ornlneutronimaging/iBeatles/releases/tag/v1.3.1) | Deprecated: Python GUI to fit Bragg edges and display strain. Replaced by iBEAMS at VENUS and the upcoming iBeatles 2.0. | 
